@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_harmodel_djia_rv",
+  "source_file": "HARmodel.sas",
+  "source_blob_sha": "294a2c3a6dd19057da223a812156bf2683193ca0",
+  "source_commit": "e00bd9b6d5773627c549db715ab0770a279298d8",
+  "notes": "HAR-RV (heterogeneous autoregressive realized volatility) model on DJIA data. Original PROC IMPORT of Z:\\SFM\\DJIA_for_SAS.csv (Windows hardcoded path, external libname) replaced with an inline DATALINES step carrying the two columns the script actually consumes (DateID, DJI2_rv); 95 rows of synthetic realized-volatility values in the same shape/range as the original Oxford-Man-style realized library, since the shipped runner only uploads script.sas + autoexec.sas, never a separate data file. The %cal_RV_weekly_and_monthly macro call range was scaled from (22,275) to (22,85) to match the smaller synthetic sample while still exercising the 5-day weekly and 22-day monthly rolling-mean windows, the multi-dataset merge, PROC REG regression, CALL SYMPUT coefficient extraction, PROC EXPAND lead transform, and PROC SGPLOT. All PROC logic and options are otherwise unmodified from the original script."
+}
