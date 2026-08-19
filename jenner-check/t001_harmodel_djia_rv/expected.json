@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T05:20:00Z",
+  "_captured_run_id": "r_4f517a009e734758a99392a92c9cd530",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote proj1_reg_rv (64 rows, 6 columns).",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated.",
+    "NOTE: Wrote proj1_betas (1 rows, 9 columns).",
+    "NOTE: Output dataset 'proj1_plot' has 64 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
